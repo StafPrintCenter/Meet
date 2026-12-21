@@ -7,5 +7,5 @@ export default {
   mw: `${LOGO}/MEET-MW.png`,
   dc: `${LOGO}/MEET-DC.png`,
   dw: `${LOGO}/MEET-DW.png`,
-  meta: `${HERE}/all/meta/meet.avif`,
+  meta: `${HERE}/all/meta/meet.webp`,
 };
